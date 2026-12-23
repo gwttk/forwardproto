@@ -7,6 +7,16 @@
 # "reject" means drop connection
 
 #auto rules
+.krene.com direct
+.sury.org proxy
+.zfrontier.com direct
+.kumao.app proxy
+.gamyr.wiki proxy
+.leyuansu.com direct
+.admpv.com direct
+.neurosama.info direct
+.dxzxgyl.com direct
+.vanilla.tools proxy
 .yuyueweb.com direct
 .1hjscaqfh35f.com proxy
 .grandtheftgta.com proxy
