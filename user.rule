@@ -7,6 +7,7 @@
 # "reject" means drop connection
 
 #auto rules
+.harrypotter.com proxy
 .krene.com direct
 .sury.org proxy
 .zfrontier.com direct
